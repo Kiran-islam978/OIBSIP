@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiran-Al-Islam | Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        
+        <!-- LEFT SIDE: Profile & Info -->
+        <div class="info-section">
+            <div class="logo-area">
+                <h2>Kiran<span>-Al-Islam</span></h2>
+                <p>Web Developer & Graphic Designer</p>
+            </div>
+            
+            <h1>Temperature Converter <span>🌡️</span></h1>
+            <p class="description">A simple yet powerful tool to instantly convert temperatures between Celsius, Fahrenheit, and Kelvin. Try it out on the right! 👉</p>
+            
+            <div class="features">
+                <div class="feature-item">✨ <strong>Real-time Validation</strong></div>
+                <div class="feature-item">🛡️ <strong>Absolute Zero Check</strong></div>
+                <div class="feature-item">🎨 <strong>Clean & Modern UI</strong></div>
+            </div>
+
+            <div class="footer-text">
+                <p>Built with ❤️ using HTML, CSS & JS</p>
+            </div>
+        </div>
+
+        <!-- RIGHT SIDE: Converter Box -->
+        <div class="converter-section">
+            <div class="converter-box">
+                <h3>Enter Value 🚀</h3>
+                
+                <div class="input-group">
+                    <input type="number" id="tempInput" placeholder="e.g. 25">
+                    <select id="unitSelect">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <button onclick="convertTemp()">Convert Now</button>
+
+                <div id="resultBox" class="result-box">
+                    <p style="color: #94a3b8; font-size: 0.9rem;">Waiting for input... ⏳</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
